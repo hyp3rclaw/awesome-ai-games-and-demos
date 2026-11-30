@@ -12,7 +12,10 @@
       "tags": [
         "manga",
         "black-and-white",
-        "chapter-1"
+        "chapter-1",
+        "skill-tree",
+        "loadouts",
+        "unlocks"
       ],
       "platforms": [
         "web"
@@ -41,6 +44,19 @@
           "label": "Watch gameplay"
         }
       ],
+      "latest_update": {
+        "date": "2026-11-29",
+        "title": "Day 2 brings a new map and an expanded skill tree",
+        "summary": "Tushar shares a new map that advances the story, new combat sequences, and an expanded skill tree with new abilities. The update also shows new badges, unlocks, devlogs, and loadouts, and reports visual and sound effects improvements and performance optimizations.",
+        "play_url": "https://app.usecrayon.ai/play/thread-ripper",
+        "video_url": "https://x.com/TusharXo/status/2127013430297247861",
+        "made_with": [
+          "crayon",
+          "fable",
+          "neon",
+          "threejs"
+        ]
+      },
       "added": "2026-11-27",
       "slug": "thread-ripper",
       "type": "game",
