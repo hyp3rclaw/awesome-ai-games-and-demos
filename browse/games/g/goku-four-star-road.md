@@ -10,14 +10,22 @@ Kid Goku sets out alone to find his grandfather's four-star Dragon Ball. Fight t
 
 [**Play free**](https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=goku-four-star-road) · [**Original gameplay**](https://x.com/aniketjart/status/2121793239175119279)
 
+**December 1, 2026 update · A new level featuring Buyon**
+
+Aniket adds Buyon in a short new level inspired by the Red Ribbon Army arc.
+
+This update credits [Three.js](../../made-with/threejs.md) · [Fable 5.2](../../made-with/fable-5-2.md) · [Gemini Neon](../../made-with/gemini-neon.md) · [🖍️ Crayon](../../made-with/crayon.md).
+
+[**Watch the update on X**](https://x.com/aniketjart/status/2127601637816680619)
+
+<details>
+<summary>Previous updates</summary>
+
 **November 27, 2026 update · Animation polish and two maps in development**
 
 Aniket shared a progression clip and described ongoing work on the 3D models for animation. Two more maps are in development. Aniket credits Gemini 4 Neon for recording the clip.
 
 [**Watch the update on X**](https://x.com/aniketjart/status/2126186809902440836)
-
-<details>
-<summary>Previous updates</summary>
 
 **November 26, 2026 update · Eighter joins Goku in the maze**
 
@@ -47,6 +55,6 @@ This update credits [Gemini Neon](../../made-with/gemini-neon.md) · [Fable 5.2]
 | **Input** | keyboard |
 | **Modes** | single-player |
 | **Price** | free |
-| **Tags** | [#fan-game](../../tags/fan-game.md) [#anime](../../tags/anime.md) [#dragon-ball](../../tags/dragon-ball.md) [#red-ribbon-army](../../tags/red-ribbon-army.md) [#android-8](../../tags/android-8.md) [#maze](../../tags/maze.md) [#ninja-murasaki](../../tags/ninja-murasaki.md) |
+| **Tags** | [#fan-game](../../tags/fan-game.md) [#anime](../../tags/anime.md) [#dragon-ball](../../tags/dragon-ball.md) [#red-ribbon-army](../../tags/red-ribbon-army.md) [#android-8](../../tags/android-8.md) [#maze](../../tags/maze.md) [#ninja-murasaki](../../tags/ninja-murasaki.md) [#buyon](../../tags/buyon.md) |
 | **Note** | Fan-made, non-commercial |
 | **Added** | 2026-11-15 |

@@ -227,7 +227,8 @@
         "red-ribbon-army",
         "android-8",
         "maze",
-        "ninja-murasaki"
+        "ninja-murasaki",
+        "buyon"
       ],
       "platforms": [
         "web"
@@ -267,14 +268,27 @@
         }
       ],
       "latest_update": {
-        "date": "2026-11-27",
-        "title": "Animation polish and two maps in development",
-        "summary": "Aniket shared a progression clip and described ongoing work on the 3D models for animation. Two more maps are in development. Aniket credits Gemini 4 Neon for recording the clip.",
+        "date": "2026-12-01",
+        "title": "A new level featuring Buyon",
+        "summary": "Aniket adds Buyon in a short new level inspired by the Red Ribbon Army arc.",
         "play_url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
-        "video_url": "https://x.com/aniketjart/status/2126186809902440836",
-        "made_with": []
+        "video_url": "https://x.com/aniketjart/status/2127601637816680619",
+        "made_with": [
+          "threejs",
+          "fable-5-2",
+          "gemini-neon",
+          "crayon"
+        ]
       },
       "previous_updates": [
+        {
+          "date": "2026-11-27",
+          "title": "Animation polish and two maps in development",
+          "summary": "Aniket shared a progression clip and described ongoing work on the 3D models for animation. Two more maps are in development. Aniket credits Gemini 4 Neon for recording the clip.",
+          "play_url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+          "video_url": "https://x.com/aniketjart/status/2126186809902440836",
+          "made_with": []
+        },
         {
           "date": "2026-11-26",
           "title": "Eighter joins Goku in the maze",
