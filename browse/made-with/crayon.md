@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td width="25%" valign="top">
-<a href="../games/t/thread-ripper.md"><img src="../../media/thumbs/thread-ripper.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a><br>
+<a href="../games/t/thread-ripper.md"><img src="../../media/thumbs/thread-ripper/2026-12-04.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a><br>
 <b><a href="../games/t/thread-ripper.md">Thread Ripper</a></b><br>
 A black-and-white manga roguelike set in a ruined shrine.<br>
 <sub>Game · Web browser · by <a href="../creators/tusharxo.md">Tushar</a></sub><br>

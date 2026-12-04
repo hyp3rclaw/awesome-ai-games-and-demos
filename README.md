@@ -43,7 +43,7 @@ Collecting and showcasing AI gems ~ browser games, 3D demos, interactive project
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="browse/games/t/thread-ripper.md"><img src="media/thumbs/thread-ripper.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a><br>
+<a href="browse/games/t/thread-ripper.md"><img src="media/thumbs/thread-ripper/2026-12-04.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a><br>
 <b><a href="browse/games/t/thread-ripper.md">Thread Ripper</a></b><br>
 A black-and-white manga roguelike set in a ruined shrine.<br>
 <sub>Game · Web browser · by <a href="browse/creators/tusharxo.md">Tushar</a></sub><br>
