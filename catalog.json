@@ -15,7 +15,9 @@
         "chapter-1",
         "skill-tree",
         "loadouts",
-        "unlocks"
+        "unlocks",
+        "wave-survival",
+        "boss-battle"
       ],
       "platforms": [
         "web"
@@ -45,11 +47,11 @@
         }
       ],
       "latest_update": {
-        "date": "2026-11-29",
-        "title": "Day 2 brings a new map and an expanded skill tree",
-        "summary": "Tushar shares a new map that advances the story, new combat sequences, and an expanded skill tree with new abilities. The update also shows new badges, unlocks, devlogs, and loadouts, and reports visual and sound effects improvements and performance optimizations.",
+        "date": "2026-12-04",
+        "title": "The Weave rebalance and 400+ hours played",
+        "summary": "Crayon reports over 400 hours of player time. Sever leads from the village through the forest to the shrine, with the Lantern Keeper appearing from wave 4. Weave has faster spawns, harder hits, and changes to the Matron and Empty Loom boss fights. Mend starts with two charges, restores 35% health per use, and can be interrupted by hits. Power-ups are scarcer, some run cards now have trade-offs, and Loom tiers take around five to seven runs.",
         "play_url": "https://app.usecrayon.ai/play/thread-ripper",
-        "video_url": "https://x.com/TusharXo/status/2127013430297247861",
+        "devlog_url": "https://itch.io/blog/1830809/thread-ripper-devlog-400-hours-played-and-the-weave-rebalance",
         "made_with": [
           "crayon",
           "fable",
@@ -57,6 +59,21 @@
           "threejs"
         ]
       },
+      "previous_updates": [
+        {
+          "date": "2026-11-29",
+          "title": "Day 2 brings a new map and an expanded skill tree",
+          "summary": "Tushar shares a new map that advances the story, new combat sequences, and an expanded skill tree with new abilities. The update also shows new badges, unlocks, devlogs, and loadouts, and reports visual and sound effects improvements and performance optimizations.",
+          "play_url": "https://app.usecrayon.ai/play/thread-ripper",
+          "video_url": "https://x.com/TusharXo/status/2127013430297247861",
+          "made_with": [
+            "crayon",
+            "fable",
+            "neon",
+            "threejs"
+          ]
+        }
+      ],
       "added": "2026-11-27",
       "slug": "thread-ripper",
       "type": "game",
