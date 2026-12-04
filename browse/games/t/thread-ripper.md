@@ -2,7 +2,7 @@
 
 # Thread Ripper
 
-<a href="https://app.usecrayon.ai/play/thread-ripper?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=thread-ripper"><img src="../../../media/thumbs/thread-ripper.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a>
+<a href="https://app.usecrayon.ai/play/thread-ripper?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=thread-ripper"><img src="../../../media/covers/thread-ripper.jpg" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a>
 
 **A black-and-white manga roguelike set in a ruined shrine.**
 
