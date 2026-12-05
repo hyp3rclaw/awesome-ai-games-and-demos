@@ -245,7 +245,9 @@
         "android-8",
         "maze",
         "ninja-murasaki",
-        "buyon"
+        "buyon",
+        "general-white",
+        "muscle-tower"
       ],
       "platforms": [
         "web"
@@ -285,19 +287,31 @@
         }
       ],
       "latest_update": {
-        "date": "2026-12-01",
-        "title": "A new level featuring Buyon",
-        "summary": "Aniket adds Buyon in a short new level inspired by the Red Ribbon Army arc.",
+        "date": "2026-12-05",
+        "title": "The Muscle Tower finale",
+        "summary": "Aniket calls this the final update. Goku takes on General White, rescues the village elder, and brings down Muscle Tower.",
         "play_url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
-        "video_url": "https://x.com/aniketjart/status/2127601637816680619",
+        "video_url": "https://x.com/aniketjart/status/2129094775995543693",
         "made_with": [
-          "threejs",
-          "fable-5-2",
           "gemini-neon",
+          "threejs",
           "crayon"
         ]
       },
       "previous_updates": [
+        {
+          "date": "2026-12-01",
+          "title": "A new level featuring Buyon",
+          "summary": "Aniket adds Buyon in a short new level inspired by the Red Ribbon Army arc.",
+          "play_url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+          "video_url": "https://x.com/aniketjart/status/2127601637816680619",
+          "made_with": [
+            "threejs",
+            "fable-5-2",
+            "gemini-neon",
+            "crayon"
+          ]
+        },
         {
           "date": "2026-11-27",
           "title": "Animation polish and two maps in development",
