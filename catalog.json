@@ -1,6 +1,53 @@
 {
-  "count": 5,
+  "count": 6,
   "games": [
+    {
+      "title": "KEYMASH!",
+      "summary": "Sprint across giant keyboards in space, dodge spikes, and collect coins.",
+      "description": "Run across giant keyboards floating in space, dodge spike hazards, and collect coins.",
+      "genres": [
+        "arcade",
+        "platformer",
+        "action"
+      ],
+      "tags": [
+        "runner",
+        "space",
+        "keyboard",
+        "obstacle-course",
+        "coins"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [
+        "keyboard"
+      ],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "neon",
+        "threejs"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/keymash"
+        }
+      ],
+      "videos": [],
+      "added": "2026-12-08",
+      "note": "Built with Crayon Pro.",
+      "slug": "keymash",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/keymash",
+      "play_url": "https://app.usecrayon.ai/play/keymash",
+      "page": "browse/games/k/keymash.md",
+      "thumb": "media/thumbs/keymash.webp",
+      "cover": "media/thumbs/keymash.webp",
+      "featured": false
+    },
     {
       "title": "Thread Ripper",
       "summary": "A black-and-white manga roguelike set in a ruined shrine.",
