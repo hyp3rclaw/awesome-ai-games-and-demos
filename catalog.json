@@ -1,6 +1,58 @@
 {
-  "count": 6,
+  "count": 7,
   "games": [
+    {
+      "title": "SOL",
+      "summary": "A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.",
+      "description": "Pilot Luna on a sci-fi courier adventure. Deliver mail between tropical islands, dive into ocean depths to uncover shipwreck secrets, and carry packages beyond the stars.",
+      "genres": [
+        "adventure",
+        "flying",
+        "story"
+      ],
+      "tags": [
+        "sci-fi",
+        "cozy",
+        "courier",
+        "delivery",
+        "exploration",
+        "ocean",
+        "space"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "gpt-6-3-astra"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/sol"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2131821598143566268",
+          "label": "Watch announcement"
+        }
+      ],
+      "added": "2026-12-13",
+      "note": "Built with Crayon Pro.",
+      "slug": "sol",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/sol",
+      "play_url": "https://app.usecrayon.ai/play/sol",
+      "page": "browse/games/s/sol.md",
+      "thumb": "media/thumbs/sol.webp",
+      "cover": "media/thumbs/sol.webp",
+      "featured": false
+    },
     {
       "title": "KEYMASH!",
       "summary": "Sprint across giant keyboards in space, dodge spikes, and collect coins.",
