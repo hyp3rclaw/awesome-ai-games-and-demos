@@ -1,6 +1,62 @@
 {
-  "count": 7,
+  "count": 8,
   "games": [
+    {
+      "title": "The Return Line",
+      "summary": "Run and jump across 13 floating worlds in an endless anime parkour game.",
+      "description": "Jump moving trains, find shortcuts, and keep climbing through floating cities, impossible railways, and dreamlike worlds in an endless anime-inspired parkour adventure.",
+      "genres": [
+        "action",
+        "adventure",
+        "platformer"
+      ],
+      "tags": [
+        "anime",
+        "parkour",
+        "endless-runner",
+        "floating-worlds",
+        "trains",
+        "shortcuts"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "gpt-6-3-astra"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/the-return-line"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/TusharXo/status/2132188830199619678",
+          "label": "GPT 6.3 Astra demo"
+        },
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2132180626346541085",
+          "label": "Game announcement"
+        }
+      ],
+      "added": "2026-12-14",
+      "note": "Built with Crayon Pro.",
+      "slug": "the-return-line",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/the-return-line",
+      "play_url": "https://app.usecrayon.ai/play/the-return-line",
+      "page": "browse/games/t/the-return-line.md",
+      "thumb": "media/thumbs/the-return-line.webp",
+      "cover": "media/thumbs/the-return-line.webp",
+      "featured": false
+    },
     {
       "title": "SOL",
       "summary": "A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.",
