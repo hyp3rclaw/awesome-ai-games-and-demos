@@ -8,7 +8,7 @@
 
 Jump moving trains, find shortcuts, and keep climbing through floating cities, impossible railways, and dreamlike worlds in an endless anime-inspired parkour adventure.
 
-[**Play**](https://app.usecrayon.ai/play/the-return-line?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=the-return-line) · [**GPT 6.3 Astra demo**](https://x.com/TusharXo/status/2132188830199619678) · [**Game announcement**](https://x.com/usecrayon/status/2132180626346541085)
+[**Play**](https://app.usecrayon.ai/play/the-return-line?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=the-return-line) · [**Game announcement**](https://x.com/usecrayon/status/2132180626346541085)
 
 | | |
 |---|---|

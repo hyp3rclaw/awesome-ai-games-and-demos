@@ -37,11 +37,6 @@
       "videos": [
         {
           "type": "x",
-          "url": "https://x.com/TusharXo/status/2132188830199619678",
-          "label": "GPT 6.3 Astra demo"
-        },
-        {
-          "type": "x",
           "url": "https://x.com/usecrayon/status/2132180626346541085",
           "label": "Game announcement"
         }
@@ -513,8 +508,50 @@
       "featured": true
     }
   ],
-  "showcase_count": 2,
+  "showcase_count": 3,
   "showcase": [
+    {
+      "title": "Astra 6.3 Car Demo",
+      "type": "demo",
+      "summary": "A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra.",
+      "description": "A short visual demo of a customized pink tuner car with anime-inspired livery, shown against a cherry blossom city at sunset.",
+      "tags": [
+        "car",
+        "automotive",
+        "anime",
+        "cherry-blossom",
+        "gpt-6-3-astra"
+      ],
+      "platforms": [],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "gpt-6-3-astra"
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://x.com/TusharXo/status/2132188830199619678"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/TusharXo/status/2132188830199619678",
+          "label": "Watch the Astra car demo"
+        }
+      ],
+      "added": "2026-12-14",
+      "slug": "astra-6-3-car-demo",
+      "url": "https://x.com/TusharXo/status/2132188830199619678",
+      "play_url": null,
+      "genres": [],
+      "page": "browse/showcase/a/astra-6-3-car-demo.md",
+      "thumb": "media/thumbs/astra-6-3-car-demo.webp",
+      "cover": "media/thumbs/astra-6-3-car-demo.webp",
+      "featured": false
+    },
     {
       "title": "Low-Poly City Architecture Pack",
       "type": "asset-pack",
