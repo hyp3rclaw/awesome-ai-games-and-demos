@@ -1,6 +1,56 @@
 {
-  "count": 9,
+  "count": 10,
   "games": [
+    {
+      "title": "Swarm Control",
+      "summary": "Play as xQc in a 3D roguelite shooter against endless AI agent swarms.",
+      "description": "xQc pushed AI agents a little too far. Now they are coming for him in this 3D roguelite shooter, where you face endless swarms of AI agents.",
+      "genres": [
+        "shooter",
+        "action",
+        "roguelike"
+      ],
+      "tags": [
+        "3d",
+        "xqc",
+        "ai-agents",
+        "endless-waves",
+        "roguelite",
+        "swarm"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "gpt-6-3-astra"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/swarm-control"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2132569805928718552",
+          "label": "Watch announcement"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "swarm-control",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/swarm-control",
+      "play_url": "https://app.usecrayon.ai/play/swarm-control",
+      "page": "browse/games/s/swarm-control.md",
+      "thumb": "media/thumbs/swarm-control.webp",
+      "cover": "media/thumbs/swarm-control.webp",
+      "featured": false
+    },
     {
       "title": "Asgard — Sunwing",
       "summary": "Fly across Asgard on golden wings or use a hammer to pull through the sky.",

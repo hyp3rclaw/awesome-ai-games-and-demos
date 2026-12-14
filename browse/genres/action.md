@@ -2,10 +2,17 @@
 
 # ⚔️ Action
 
-6 listings, newest first.
+7 listings, newest first.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/s/swarm-control.md"><img src="../../media/thumbs/swarm-control.webp" alt="Swarm Control: Play as xQc in a 3D roguelite shooter against endless AI agent swarms." width="100%"></a><br>
+<b><a href="../games/s/swarm-control.md">Swarm Control</a></b><br>
+Play as xQc in a 3D roguelite shooter against endless AI agent swarms.<br>
+<sub>Game · Web browser</sub><br>
+<sub><a href="https://app.usecrayon.ai/play/swarm-control?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=swarm-control">Play</a> · <a href="https://x.com/usecrayon/status/2132569805928718552">Watch announcement</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/t/the-return-line.md"><img src="../../media/thumbs/the-return-line.webp" alt="The Return Line: Run and jump across 13 floating worlds in an endless anime parkour game." width="100%"></a><br>
 <b><a href="../games/t/the-return-line.md">The Return Line</a></b><br>
@@ -27,6 +34,8 @@ A black-and-white manga roguelike set in a ruined shrine.<br>
 <sub>Game · Web browser · by <a href="../creators/tusharxo.md">Tushar</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/thread-ripper?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=thread-ripper">Play</a> · <a href="https://x.com/TusharXo/status/2126334267894677982">Watch gameplay</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/y/yoyo-survival.md"><img src="../../media/thumbs/yoyo-survival.webp" alt="Yoyo Survival: Fight waves of goblins with a cosmic yoyo and chain tricks to survive." width="100%"></a><br>
 <b><a href="../games/y/yoyo-survival.md">Yoyo Survival</a></b><br>
@@ -34,8 +43,6 @@ Fight waves of goblins with a cosmic yoyo and chain tricks to survive.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/951dfd15-82b3-4af4-be4d-96ac83d23227?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=yoyo-survival">Play</a> · <a href="https://x.com/usecrayon/status/2123888594897301996">Watch on X</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/h/heatsink.md"><img src="../../media/thumbs/heatsink.webp" alt="HEATSINK: Race an armed drone through a rainy megacity while keeping its ramjet from overheating." width="100%"></a><br>
 <b><a href="../games/h/heatsink.md">HEATSINK</a></b><br>
@@ -50,7 +57,6 @@ Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower<br>
 <sub>Game · Web browser · keyboard · free · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=goku-four-star-road">Play free</a> · <a href="https://x.com/aniketjart/status/2121793239175119279">Original gameplay</a></sub>
 </td>
-<td width="25%"></td>
 <td width="25%"></td>
 </tr>
 </table>
