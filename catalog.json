@@ -611,8 +611,51 @@
       "featured": true
     }
   ],
-  "showcase_count": 3,
+  "showcase_count": 4,
   "showcase": [
+    {
+      "title": "GPT 6.3 Astra Demo",
+      "type": "demo",
+      "summary": "A first-person dual-pistol animation in a neon-lit sci-fi corridor.",
+      "description": "A short visual demo showing a first-person character handling two pistols in a futuristic corridor.",
+      "tags": [
+        "3d",
+        "first-person",
+        "dual-wield",
+        "sci-fi",
+        "animation",
+        "shooter"
+      ],
+      "platforms": [],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "gpt-6-3-astra"
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://x.com/TusharXo/status/2132275874032676962"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/TusharXo/status/2132275874032676962",
+          "label": "Watch the demo"
+        }
+      ],
+      "added": "2026-12-15",
+      "slug": "gpt-6-3-astra-demo",
+      "url": "https://x.com/TusharXo/status/2132275874032676962",
+      "play_url": null,
+      "genres": [],
+      "page": "browse/showcase/g/gpt-6-3-astra-demo.md",
+      "thumb": "media/thumbs/gpt-6-3-astra-demo.webp",
+      "cover": "media/thumbs/gpt-6-3-astra-demo.webp",
+      "featured": false
+    },
     {
       "title": "Astra 6.3 Car Demo",
       "type": "demo",
