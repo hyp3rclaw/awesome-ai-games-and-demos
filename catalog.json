@@ -1,6 +1,59 @@
 {
-  "count": 8,
+  "count": 9,
   "games": [
+    {
+      "title": "Asgard — Sunwing",
+      "summary": "Fly across Asgard on golden wings or use a hammer to pull through the sky.",
+      "description": "Fly over the Bifröst on Eira’s golden wings or let Rúnar’s hammer pull you through the sky. Dive through waterfalls, land on rooftops and explore Asgard under the northern lights.",
+      "genres": [
+        "flying",
+        "adventure",
+        "simulation"
+      ],
+      "tags": [
+        "asgard",
+        "norse-mythology",
+        "bifrost",
+        "flight",
+        "exploration",
+        "waterfalls"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [
+        "aniketjart"
+      ],
+      "made_with": [
+        "gpt-6-3-astra",
+        "threejs",
+        "crayon"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/asgard-sunwing"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/aniketjart/status/2132272999688737101",
+          "label": "Watch gameplay"
+        }
+      ],
+      "added": "2026-12-14",
+      "slug": "asgard-sunwing",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/asgard-sunwing",
+      "play_url": "https://app.usecrayon.ai/play/asgard-sunwing",
+      "page": "browse/games/a/asgard-sunwing.md",
+      "thumb": "media/thumbs/asgard-sunwing.webp",
+      "cover": "media/thumbs/asgard-sunwing.webp",
+      "featured": false
+    },
     {
       "title": "The Return Line",
       "summary": "Run and jump across 13 floating worlds in an endless anime parkour game.",

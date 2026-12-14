@@ -4,6 +4,7 @@
 
 | Listing | Type and genres | What it is | Open |
 |---|---|---|---|
+| [**Asgard — Sunwing**](games/a/asgard-sunwing.md) | Game · Flying · Adventure · Simulation | Fly across Asgard on golden wings or use a hammer to pull through the sky. | [Play](https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=asgard-sunwing) |
 | [**Astra 6.3 Car Demo**](showcase/a/astra-6-3-car-demo.md) | Demo | A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra. | [Try demo](https://x.com/TusharXo/status/2132188830199619678) |
 | [**Crayon Heat**](games/c/crayon-heat.md) | Game · Racing · Driving | Tune your car in the garage and drift past rivals on city streets at night. | [Play free](https://app.usecrayon.ai/play/0ad7fcc3-13e3-4d31-8a91-024f445ca94c?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=crayon-heat) |
 | [**Goku: Four-Star Road**](games/g/goku-four-star-road.md) | Game · Action · Adventure · Beat 'em up | Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower | [Play free](https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=goku-four-star-road) |
