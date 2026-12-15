@@ -1,6 +1,59 @@
 {
-  "count": 10,
+  "count": 11,
   "games": [
+    {
+      "title": "Fist Circuit",
+      "summary": "Master five fighters and chain combos in a 3D arcade fighter with story quests.",
+      "description": "Choose from five distinct fighters, chain combos and spirit finishers, upgrade abilities and climb the Endless Tower in this 3D arcade fighting game.",
+      "genres": [
+        "fighting",
+        "arcade",
+        "action",
+        "story"
+      ],
+      "tags": [
+        "3d",
+        "arcade-fighter",
+        "combat-combos",
+        "story-quests",
+        "spirit-finishers",
+        "character-upgrades",
+        "endless-tower"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "gpt-6-3-astra",
+        "threejs"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/fist-circuit"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2132943305101181084",
+          "label": "Watch announcement"
+        }
+      ],
+      "added": "2026-12-16",
+      "slug": "fist-circuit",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/fist-circuit",
+      "play_url": "https://app.usecrayon.ai/play/fist-circuit",
+      "page": "browse/games/f/fist-circuit.md",
+      "thumb": "media/thumbs/fist-circuit.webp",
+      "cover": "media/thumbs/fist-circuit.webp",
+      "featured": false
+    },
     {
       "title": "Swarm Control",
       "summary": "Play as xQc in a 3D roguelite shooter against endless AI agent swarms.",
