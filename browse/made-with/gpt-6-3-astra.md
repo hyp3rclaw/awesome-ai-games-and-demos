@@ -2,10 +2,17 @@
 
 # Made with GPT 6.3 Astra
 
-7 listings.
+8 listings.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/n/northline-truck-simulator.md"><img src="../../media/thumbs/northline-truck-simulator.webp" alt="Northline Truck Simulator: Drive scenic routes and deliver cargo in a realistic truck simulator." width="100%"></a><br>
+<b><a href="../games/n/northline-truck-simulator.md">Northline Truck Simulator</a></b><br>
+Drive scenic routes and deliver cargo in a realistic truck simulator.<br>
+<sub>Game · Web browser</sub><br>
+<sub><a href="https://app.usecrayon.ai/play/northline-truck-simulator?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=northline-truck-simulator">Play</a> · <a href="https://x.com/usecrayon/status/2133297962625450426">Watch announcement</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/f/fist-circuit.md"><img src="../../media/thumbs/fist-circuit.webp" alt="Fist Circuit: Master five fighters and chain combos in a 3D arcade fighter with story quests." width="100%"></a><br>
 <b><a href="../games/f/fist-circuit.md">Fist Circuit</a></b><br>
@@ -27,6 +34,8 @@ Play as xQc in a 3D roguelite shooter against endless AI agent swarms.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/swarm-control?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=swarm-control">Play</a> · <a href="https://x.com/usecrayon/status/2132569805928718552">Watch announcement</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/a/asgard-sunwing.md"><img src="../../media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard on golden wings or use a hammer to pull through the sky." width="100%"></a><br>
 <b><a href="../games/a/asgard-sunwing.md">Asgard — Sunwing</a></b><br>
@@ -34,8 +43,6 @@ Fly across Asgard on golden wings or use a hammer to pull through the sky.<br>
 <sub>Game · Web browser · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Watch gameplay</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../showcase/a/astra-6-3-car-demo.md"><img src="../../media/thumbs/astra-6-3-car-demo.webp" alt="Astra 6.3 Car Demo: A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra." width="100%"></a><br>
 <b><a href="../showcase/a/astra-6-3-car-demo.md">Astra 6.3 Car Demo</a></b><br>
@@ -57,6 +64,5 @@ A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.<b
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/sol?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=sol">Play</a> · <a href="https://x.com/usecrayon/status/2131821598143566268">Watch announcement</a></sub>
 </td>
-<td width="25%"></td>
 </tr>
 </table>

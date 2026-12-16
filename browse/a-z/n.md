@@ -1,0 +1,7 @@
+[← A–Z](../all.md)
+
+# Listings starting with N
+
+| Listing | Type and genres | What it is | Open |
+|---|---|---|---|
+| [**Northline Truck Simulator**](../games/n/northline-truck-simulator.md) | Game · Simulation · Driving | Drive scenic routes and deliver cargo in a realistic truck simulator. | [Play](https://app.usecrayon.ai/play/northline-truck-simulator?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=northline-truck-simulator) |

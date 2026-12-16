@@ -1,6 +1,58 @@
 {
-  "count": 11,
+  "count": 12,
   "games": [
+    {
+      "title": "Northline Truck Simulator",
+      "summary": "Drive scenic routes and deliver cargo in a realistic truck simulator.",
+      "description": "Take on cargo deliveries across scenic routes in an immersive truck driving simulator with realistic physics, detailed interiors and dynamic weather.",
+      "genres": [
+        "simulation",
+        "driving"
+      ],
+      "tags": [
+        "truck-simulator",
+        "trucking",
+        "cargo-delivery",
+        "realistic-physics",
+        "scenic-routes",
+        "dynamic-weather",
+        "detailed-interiors"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "gpt-6-3-astra",
+        "neon",
+        "threejs"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/northline-truck-simulator"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2133297962625450426",
+          "label": "Watch announcement"
+        }
+      ],
+      "added": "2026-12-17",
+      "slug": "northline-truck-simulator",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/northline-truck-simulator",
+      "play_url": "https://app.usecrayon.ai/play/northline-truck-simulator",
+      "page": "browse/games/n/northline-truck-simulator.md",
+      "thumb": "media/thumbs/northline-truck-simulator.webp",
+      "cover": "media/thumbs/northline-truck-simulator.webp",
+      "featured": false
+    },
     {
       "title": "Fist Circuit",
       "summary": "Master five fighters and chain combos in a 3D arcade fighter with story quests.",

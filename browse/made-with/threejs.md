@@ -2,10 +2,17 @@
 
 # Made with Three.js
 
-7 listings.
+8 listings.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/n/northline-truck-simulator.md"><img src="../../media/thumbs/northline-truck-simulator.webp" alt="Northline Truck Simulator: Drive scenic routes and deliver cargo in a realistic truck simulator." width="100%"></a><br>
+<b><a href="../games/n/northline-truck-simulator.md">Northline Truck Simulator</a></b><br>
+Drive scenic routes and deliver cargo in a realistic truck simulator.<br>
+<sub>Game · Web browser</sub><br>
+<sub><a href="https://app.usecrayon.ai/play/northline-truck-simulator?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=northline-truck-simulator">Play</a> · <a href="https://x.com/usecrayon/status/2133297962625450426">Watch announcement</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/f/fist-circuit.md"><img src="../../media/thumbs/fist-circuit.webp" alt="Fist Circuit: Master five fighters and chain combos in a 3D arcade fighter with story quests." width="100%"></a><br>
 <b><a href="../games/f/fist-circuit.md">Fist Circuit</a></b><br>
@@ -27,6 +34,8 @@ Sprint across giant keyboards in space, dodge spikes, and collect coins.<br>
 <sub>Game · Web browser · keyboard</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/keymash?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=keymash">Play</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/t/thread-ripper.md"><img src="../../media/thumbs/thread-ripper/2026-12-04.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a><br>
 <b><a href="../games/t/thread-ripper.md">Thread Ripper</a></b><br>
@@ -34,8 +43,6 @@ A black-and-white manga roguelike set in a ruined shrine.<br>
 <sub>Game · Web browser · by <a href="../creators/tusharxo.md">Tushar</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/thread-ripper?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=thread-ripper">Play</a> · <a href="https://x.com/TusharXo/status/2126334267894677982">Watch gameplay</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/y/yoyo-survival.md"><img src="../../media/thumbs/yoyo-survival.webp" alt="Yoyo Survival: Fight waves of goblins with a cosmic yoyo and chain tricks to survive." width="100%"></a><br>
 <b><a href="../games/y/yoyo-survival.md">Yoyo Survival</a></b><br>
@@ -57,6 +64,5 @@ Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower<br>
 <sub>Game · Web browser · keyboard · free · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=goku-four-star-road">Play free</a> · <a href="https://x.com/aniketjart/status/2121793239175119279">Original gameplay</a></sub>
 </td>
-<td width="25%"></td>
 </tr>
 </table>
