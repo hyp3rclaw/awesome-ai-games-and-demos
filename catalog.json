@@ -688,6 +688,7 @@
         "opus-5-5",
         "gpt-images",
         "gemini-neon",
+        "gpt-6-3-astra",
         "threejs"
       ],
       "links": [
@@ -704,18 +705,31 @@
         }
       ],
       "latest_update": {
-        "date": "2026-12-05",
-        "title": "The Muscle Tower finale",
-        "summary": "Aniket calls this the final update. Goku takes on General White, rescues the village elder, and brings down Muscle Tower.",
+        "date": "2026-12-17",
+        "title": "Cleanup update before a development pause",
+        "summary": "Aniket cleaned up the Dragon Ball: Red Ribbon fan game and says this is his last update for a while as he focuses on other projects. The post credits Astra 6.3 for polish, plus Fable 5.2, Crayon and Three.js.",
         "play_url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
-        "video_url": "https://x.com/aniketjart/status/2129094775995543693",
+        "video_url": "https://x.com/aniketjart/status/2133415601490280556",
         "made_with": [
-          "gemini-neon",
-          "threejs",
-          "crayon"
+          "gpt-6-3-astra",
+          "fable-5-2",
+          "crayon",
+          "threejs"
         ]
       },
       "previous_updates": [
+        {
+          "date": "2026-12-05",
+          "title": "The Muscle Tower finale",
+          "summary": "Aniket calls this the final update. Goku takes on General White, rescues the village elder, and brings down Muscle Tower.",
+          "play_url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+          "video_url": "https://x.com/aniketjart/status/2129094775995543693",
+          "made_with": [
+            "gemini-neon",
+            "threejs",
+            "crayon"
+          ]
+        },
         {
           "date": "2026-12-01",
           "title": "A new level featuring Buyon",

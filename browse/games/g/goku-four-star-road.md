@@ -10,6 +10,17 @@ Kid Goku sets out alone to find his grandfather's four-star Dragon Ball. Fight t
 
 [**Play free**](https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=goku-four-star-road) · [**Original gameplay**](https://x.com/aniketjart/status/2121793239175119279)
 
+**December 17, 2026 update · Cleanup update before a development pause**
+
+Aniket cleaned up the Dragon Ball: Red Ribbon fan game and says this is his last update for a while as he focuses on other projects. The post credits Astra 6.3 for polish, plus Fable 5.2, Crayon and Three.js.
+
+This update credits [GPT 6.3 Astra](../../made-with/gpt-6-3-astra.md) · [Fable 5.2](../../made-with/fable-5-2.md) · [🖍️ Crayon](../../made-with/crayon.md) · [Three.js](../../made-with/threejs.md).
+
+[**Watch the update on X**](https://x.com/aniketjart/status/2133415601490280556)
+
+<details>
+<summary>Previous updates</summary>
+
 **December 5, 2026 update · The Muscle Tower finale**
 
 Aniket calls this the final update. Goku takes on General White, rescues the village elder, and brings down Muscle Tower.
@@ -17,9 +28,6 @@ Aniket calls this the final update. Goku takes on General White, rescues the vil
 This update credits [Gemini Neon](../../made-with/gemini-neon.md) · [Three.js](../../made-with/threejs.md) · [🖍️ Crayon](../../made-with/crayon.md).
 
 [**Watch the update on X**](https://x.com/aniketjart/status/2129094775995543693)
-
-<details>
-<summary>Previous updates</summary>
 
 **December 1, 2026 update · A new level featuring Buyon**
 
@@ -58,7 +66,7 @@ This update credits [Gemini Neon](../../made-with/gemini-neon.md) · [Fable 5.2]
 | **Type** | [Game](../../types/game.md) |
 | **Genres** | [⚔️ Action](../../genres/action.md) · [🗺️ Adventure](../../genres/adventure.md) · [👊 Beat 'em up](../../genres/beat-em-up.md) |
 | **Made by** | <a href="../../creators/aniketjart.md">Aniket</a> |
-| **Made with** | [🖍️ Crayon](../../made-with/crayon.md) · [Fable 5.2](../../made-with/fable-5-2.md) · [Meshy](../../made-with/meshy.md) · [Tripo](../../made-with/tripo.md) · [ElevenLabs](../../made-with/elevenlabs.md) · [Opus 5.5](../../made-with/opus-5-5.md) · [GPT Images](../../made-with/gpt-images.md) · [Gemini Neon](../../made-with/gemini-neon.md) · [Three.js](../../made-with/threejs.md) |
+| **Made with** | [🖍️ Crayon](../../made-with/crayon.md) · [Fable 5.2](../../made-with/fable-5-2.md) · [Meshy](../../made-with/meshy.md) · [Tripo](../../made-with/tripo.md) · [ElevenLabs](../../made-with/elevenlabs.md) · [Opus 5.5](../../made-with/opus-5-5.md) · [GPT Images](../../made-with/gpt-images.md) · [Gemini Neon](../../made-with/gemini-neon.md) · [GPT 6.3 Astra](../../made-with/gpt-6-3-astra.md) · [Three.js](../../made-with/threejs.md) |
 | **Runs on** | [🌐 Web browser](../../platforms/web.md) |
 | **Input** | keyboard |
 | **Modes** | single-player |
