@@ -2,10 +2,17 @@
 
 # 🌐 Web browser
 
-12 listings that run on Web browser, newest first.
+13 listings that run on Web browser, newest first.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/n/nightwire.md"><img src="../../media/thumbs/nightwire.webp" alt="Nightwire: Lead a team of superheroes through a citywide crisis in this episodic story game." width="100%"></a><br>
+<b><a href="../games/n/nightwire.md">Nightwire</a></b><br>
+Lead a team of superheroes through a citywide crisis in this episodic story game.<br>
+<sub>Game · Web browser</sub><br>
+<sub><a href="https://app.usecrayon.ai/play/nightwire?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=nightwire">Play</a> · <a href="https://x.com/usecrayon/status/2133673686666559714">Watch announcement</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/n/northline-truck-simulator.md"><img src="../../media/thumbs/northline-truck-simulator.webp" alt="Northline Truck Simulator: Drive scenic routes and deliver cargo in a realistic truck simulator." width="100%"></a><br>
 <b><a href="../games/n/northline-truck-simulator.md">Northline Truck Simulator</a></b><br>
@@ -27,6 +34,8 @@ Play as xQc in a 3D roguelite shooter against endless AI agent swarms.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/swarm-control?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=swarm-control">Play</a> · <a href="https://x.com/usecrayon/status/2132569805928718552">Watch announcement</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/a/asgard-sunwing.md"><img src="../../media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard on golden wings or use a hammer to pull through the sky." width="100%"></a><br>
 <b><a href="../games/a/asgard-sunwing.md">Asgard — Sunwing</a></b><br>
@@ -34,8 +43,6 @@ Fly across Asgard on golden wings or use a hammer to pull through the sky.<br>
 <sub>Game · Web browser · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Watch gameplay</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/t/the-return-line.md"><img src="../../media/thumbs/the-return-line.webp" alt="The Return Line: Run and jump across 13 floating worlds in an endless anime parkour game." width="100%"></a><br>
 <b><a href="../games/t/the-return-line.md">The Return Line</a></b><br>
@@ -57,6 +64,8 @@ Sprint across giant keyboards in space, dodge spikes, and collect coins.<br>
 <sub>Game · Web browser · keyboard</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/keymash?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=keymash">Play</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/t/thread-ripper.md"><img src="../../media/thumbs/thread-ripper/2026-12-04.webp" alt="Thread Ripper: A black-and-white manga roguelike set in a ruined shrine." width="100%"></a><br>
 <b><a href="../games/t/thread-ripper.md">Thread Ripper</a></b><br>
@@ -64,8 +73,6 @@ A black-and-white manga roguelike set in a ruined shrine.<br>
 <sub>Game · Web browser · by <a href="../creators/tusharxo.md">Tushar</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/thread-ripper?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=thread-ripper">Play</a> · <a href="https://x.com/TusharXo/status/2126334267894677982">Watch gameplay</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/y/yoyo-survival.md"><img src="../../media/thumbs/yoyo-survival.webp" alt="Yoyo Survival: Fight waves of goblins with a cosmic yoyo and chain tricks to survive." width="100%"></a><br>
 <b><a href="../games/y/yoyo-survival.md">Yoyo Survival</a></b><br>
@@ -87,6 +94,8 @@ Race an armed drone through a rainy megacity while keeping its ramjet from overh
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/4698c657-3950-438a-9b64-b5fe778fcfda?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=heatsink">Play</a> · <a href="https://x.com/aniketjart/status/2110158209738833985">Watch trailer</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/g/goku-four-star-road.md"><img src="../../media/thumbs/goku-four-star-road.webp" alt="Goku: Four-Star Road: Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower" width="100%"></a><br>
 <b><a href="../games/g/goku-four-star-road.md">Goku: Four-Star Road</a></b><br>
@@ -94,5 +103,8 @@ Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower<br>
 <sub>Game · Web browser · keyboard · free · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=goku-four-star-road">Play free</a> · <a href="https://x.com/aniketjart/status/2121793239175119279">Original gameplay</a></sub>
 </td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
 </tr>
 </table>

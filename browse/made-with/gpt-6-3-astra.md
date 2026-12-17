@@ -2,10 +2,17 @@
 
 # Made with GPT 6.3 Astra
 
-8 listings.
+9 listings.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/n/nightwire.md"><img src="../../media/thumbs/nightwire.webp" alt="Nightwire: Lead a team of superheroes through a citywide crisis in this episodic story game." width="100%"></a><br>
+<b><a href="../games/n/nightwire.md">Nightwire</a></b><br>
+Lead a team of superheroes through a citywide crisis in this episodic story game.<br>
+<sub>Game · Web browser</sub><br>
+<sub><a href="https://app.usecrayon.ai/play/nightwire?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=nightwire">Play</a> · <a href="https://x.com/usecrayon/status/2133673686666559714">Watch announcement</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/n/northline-truck-simulator.md"><img src="../../media/thumbs/northline-truck-simulator.webp" alt="Northline Truck Simulator: Drive scenic routes and deliver cargo in a realistic truck simulator." width="100%"></a><br>
 <b><a href="../games/n/northline-truck-simulator.md">Northline Truck Simulator</a></b><br>
@@ -27,6 +34,8 @@ A first-person dual-pistol animation in a neon-lit sci-fi corridor.<br>
 <sub>Demo</sub><br>
 <sub><a href="https://x.com/TusharXo/status/2132275874032676962">Try demo</a> · <a href="https://x.com/TusharXo/status/2132275874032676962">Watch the demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/s/swarm-control.md"><img src="../../media/thumbs/swarm-control.webp" alt="Swarm Control: Play as xQc in a 3D roguelite shooter against endless AI agent swarms." width="100%"></a><br>
 <b><a href="../games/s/swarm-control.md">Swarm Control</a></b><br>
@@ -34,8 +43,6 @@ Play as xQc in a 3D roguelite shooter against endless AI agent swarms.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/swarm-control?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=swarm-control">Play</a> · <a href="https://x.com/usecrayon/status/2132569805928718552">Watch announcement</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/a/asgard-sunwing.md"><img src="../../media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard on golden wings or use a hammer to pull through the sky." width="100%"></a><br>
 <b><a href="../games/a/asgard-sunwing.md">Asgard — Sunwing</a></b><br>
@@ -57,6 +64,8 @@ Run and jump across 13 floating worlds in an endless anime parkour game.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/the-return-line?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=the-return-line">Play</a> · <a href="https://x.com/usecrayon/status/2132180626346541085">Game announcement</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/s/sol.md"><img src="../../media/thumbs/sol.webp" alt="SOL: A cozy sci-fi flying adventure delivering mail from tropical islands to orbit." width="100%"></a><br>
 <b><a href="../games/s/sol.md">SOL</a></b><br>
@@ -64,5 +73,8 @@ A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.<b
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/sol?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=sol">Play</a> · <a href="https://x.com/usecrayon/status/2131821598143566268">Watch announcement</a></sub>
 </td>
+<td width="25%"></td>
+<td width="25%"></td>
+<td width="25%"></td>
 </tr>
 </table>

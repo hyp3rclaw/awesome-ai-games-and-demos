@@ -1,6 +1,59 @@
 {
-  "count": 12,
+  "count": 13,
   "games": [
+    {
+      "title": "Nightwire",
+      "summary": "Lead a team of superheroes through a citywide crisis in this episodic story game.",
+      "description": "Send heroes to handle emergencies as a citywide crisis unfolds. The first three chapters are live in this superhero story game.",
+      "genres": [
+        "story",
+        "strategy",
+        "adventure"
+      ],
+      "tags": [
+        "superhero",
+        "hero-management",
+        "emergency-response",
+        "citywide-crisis",
+        "episodic",
+        "story-game",
+        "chapters"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [],
+      "creators": [],
+      "made_with": [
+        "crayon",
+        "gpt-6-3-astra",
+        "neon",
+        "threejs"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/nightwire"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2133673686666559714",
+          "label": "Watch announcement"
+        }
+      ],
+      "added": "2026-12-18",
+      "slug": "nightwire",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/nightwire",
+      "play_url": "https://app.usecrayon.ai/play/nightwire",
+      "page": "browse/games/n/nightwire.md",
+      "thumb": "media/thumbs/nightwire.webp",
+      "cover": "media/thumbs/nightwire.webp",
+      "featured": false
+    },
     {
       "title": "Northline Truck Simulator",
       "summary": "Drive scenic routes and deliver cargo in a realistic truck simulator.",

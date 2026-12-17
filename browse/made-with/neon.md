@@ -2,10 +2,17 @@
 
 # Made with Neon
 
-3 listings.
+4 listings.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/n/nightwire.md"><img src="../../media/thumbs/nightwire.webp" alt="Nightwire: Lead a team of superheroes through a citywide crisis in this episodic story game." width="100%"></a><br>
+<b><a href="../games/n/nightwire.md">Nightwire</a></b><br>
+Lead a team of superheroes through a citywide crisis in this episodic story game.<br>
+<sub>Game · Web browser</sub><br>
+<sub><a href="https://app.usecrayon.ai/play/nightwire?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=nightwire">Play</a> · <a href="https://x.com/usecrayon/status/2133673686666559714">Watch announcement</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/n/northline-truck-simulator.md"><img src="../../media/thumbs/northline-truck-simulator.webp" alt="Northline Truck Simulator: Drive scenic routes and deliver cargo in a realistic truck simulator." width="100%"></a><br>
 <b><a href="../games/n/northline-truck-simulator.md">Northline Truck Simulator</a></b><br>
@@ -27,6 +34,5 @@ A black-and-white manga roguelike set in a ruined shrine.<br>
 <sub>Game · Web browser · by <a href="../creators/tusharxo.md">Tushar</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/thread-ripper?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=thread-ripper">Play</a> · <a href="https://x.com/TusharXo/status/2126334267894677982">Watch gameplay</a></sub>
 </td>
-<td width="25%"></td>
 </tr>
 </table>
