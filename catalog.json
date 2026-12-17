@@ -56,8 +56,8 @@
     },
     {
       "title": "Northline Truck Simulator",
-      "summary": "Drive scenic routes and deliver cargo in a realistic truck simulator.",
-      "description": "Take on cargo deliveries across scenic routes in an immersive truck driving simulator with realistic physics, detailed interiors and dynamic weather.",
+      "summary": "Drive scenic routes and deliver cargo in a realistic truck simulator with 60+ hours of gameplay.",
+      "description": "Take on cargo deliveries across scenic routes in an immersive truck driving simulator with realistic physics, detailed interiors and dynamic weather. The Day 2 update is live and features 60+ hours of gameplay.",
       "genres": [
         "simulation",
         "driving"
@@ -69,7 +69,8 @@
         "realistic-physics",
         "scenic-routes",
         "dynamic-weather",
-        "detailed-interiors"
+        "detailed-interiors",
+        "60-plus-hours-gameplay"
       ],
       "platforms": [
         "web"
@@ -94,6 +95,11 @@
           "type": "x",
           "url": "https://x.com/usecrayon/status/2133297962625450426",
           "label": "Watch announcement"
+        },
+        {
+          "type": "x",
+          "url": "https://x.com/usecrayon/status/2133657462104543725",
+          "label": "Day 2 update · 60+ hours of gameplay"
         }
       ],
       "added": "2026-12-17",
