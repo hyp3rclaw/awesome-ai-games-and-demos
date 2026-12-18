@@ -56,8 +56,8 @@
     },
     {
       "title": "Northline Truck Simulator",
-      "summary": "Drive scenic routes and deliver cargo in a realistic truck simulator with 60+ hours of gameplay.",
-      "description": "Take on cargo deliveries across scenic routes in an immersive truck driving simulator with realistic physics, detailed interiors and dynamic weather. The Day 2 update is live and features 60+ hours of gameplay.",
+      "summary": "Realistic truck simulator with 60+ hours of gameplay, new vehicles, snow mode and police patrols.",
+      "description": "Take on cargo deliveries across scenic routes in an immersive truck driving simulator with realistic physics, detailed interiors, scenic routes, dynamic weather and challenging cargo deliveries. The Day 2 update added 60+ hours of gameplay. A major update adds new vehicles, snow mode, police patrols and more.",
       "genres": [
         "simulation",
         "driving"
@@ -70,7 +70,10 @@
         "scenic-routes",
         "dynamic-weather",
         "detailed-interiors",
-        "60-plus-hours-gameplay"
+        "60-plus-hours-gameplay",
+        "new-vehicles",
+        "snow-mode",
+        "police-patrols"
       ],
       "platforms": [
         "web"
@@ -95,11 +98,34 @@
           "type": "x",
           "url": "https://x.com/usecrayon/status/2133297962625450426",
           "label": "Watch announcement"
-        },
+        }
+      ],
+      "latest_update": {
+        "date": "2026-12-18",
+        "title": "Major update adds vehicles, snow mode and police patrols",
+        "summary": "Northline gets new vehicles, snow mode, police patrols and more. The update post credits Crayon Pro, GPT 6.3 Astra, Neon and Three.js.",
+        "play_url": "https://app.usecrayon.ai/play/northline-truck-simulator",
+        "video_url": "https://x.com/usecrayon/status/2134004623677718757",
+        "made_with": [
+          "crayon",
+          "gpt-6-3-astra",
+          "neon",
+          "threejs"
+        ]
+      },
+      "previous_updates": [
         {
-          "type": "x",
-          "url": "https://x.com/usecrayon/status/2133657462104543725",
-          "label": "Day 2 update · 60+ hours of gameplay"
+          "date": "2026-12-17",
+          "title": "Day 2 update and 60+ hours of gameplay",
+          "summary": "Crayon says the Day 2 update is live and cites 60+ hours of gameplay.",
+          "play_url": "https://app.usecrayon.ai/play/northline-truck-simulator",
+          "video_url": "https://x.com/usecrayon/status/2133657462104543725",
+          "made_with": [
+            "crayon",
+            "gpt-6-3-astra",
+            "neon",
+            "threejs"
+          ]
         }
       ],
       "added": "2026-12-17",
