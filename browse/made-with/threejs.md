@@ -2,10 +2,17 @@
 
 # Made with Three.js
 
-9 listings.
+10 listings.
 
 <table>
 <tr>
+<td width="25%" valign="top">
+<a href="../games/u/ultra4-dune.md"><img src="../../media/thumbs/ultra4-dune.webp" alt="Ultra4 Dune: Race rivals across massive dunes in a multiplayer off-road desert racer." width="100%"></a><br>
+<b><a href="../games/u/ultra4-dune.md">Ultra4 Dune</a></b><br>
+Race rivals across massive dunes in a multiplayer off-road desert racer.<br>
+<sub>Game · Web browser · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
+<sub><a href="https://app.usecrayon.ai/play/ultra4-dune?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=ultra4-dune">Play</a> · <a href="https://x.com/aniketjart/status/2134113816221000165">Watch gameplay</a></sub>
+</td>
 <td width="25%" valign="top">
 <a href="../games/n/nightwire.md"><img src="../../media/thumbs/nightwire.webp" alt="Nightwire: Lead a team of superheroes through a citywide crisis in this episodic story game." width="100%"></a><br>
 <b><a href="../games/n/nightwire.md">Nightwire</a></b><br>
@@ -27,6 +34,8 @@ Master five fighters and chain combos in a 3D arcade fighter with story quests.<
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/fist-circuit?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=fist-circuit">Play</a> · <a href="https://x.com/usecrayon/status/2132943305101181084">Watch announcement</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/a/asgard-sunwing.md"><img src="../../media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard on golden wings or use a hammer to pull through the sky." width="100%"></a><br>
 <b><a href="../games/a/asgard-sunwing.md">Asgard — Sunwing</a></b><br>
@@ -34,8 +43,6 @@ Fly across Asgard on golden wings or use a hammer to pull through the sky.<br>
 <sub>Game · Web browser · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Watch gameplay</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/k/keymash.md"><img src="../../media/thumbs/keymash.webp" alt="KEYMASH!: Sprint across giant keyboards in space, dodge spikes, and collect coins." width="100%"></a><br>
 <b><a href="../games/k/keymash.md">KEYMASH!</a></b><br>
@@ -57,6 +64,8 @@ Fight waves of goblins with a cosmic yoyo and chain tricks to survive.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/951dfd15-82b3-4af4-be4d-96ac83d23227?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=yoyo-survival">Play</a> · <a href="https://x.com/usecrayon/status/2123888594897301996">Watch on X</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../games/c/crayon-heat.md"><img src="../../media/thumbs/crayon-heat.webp" alt="Crayon Heat: Tune your car in the garage and drift past rivals on city streets at night." width="100%"></a><br>
 <b><a href="../games/c/crayon-heat.md">Crayon Heat</a></b><br>
@@ -64,8 +73,6 @@ Tune your car in the garage and drift past rivals on city streets at night.<br>
 <sub>Game · Web browser · free</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/0ad7fcc3-13e3-4d31-8a91-024f445ca94c?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=crayon-heat">Play free</a> · <a href="https://x.com/usecrayon/status/2123219230749491406">Watch on X</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/g/goku-four-star-road.md"><img src="../../media/thumbs/goku-four-star-road.webp" alt="Goku: Four-Star Road: Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower" width="100%"></a><br>
 <b><a href="../games/g/goku-four-star-road.md">Goku: Four-Star Road</a></b><br>
@@ -73,7 +80,6 @@ Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower<br>
 <sub>Game · Web browser · keyboard · free · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=goku-four-star-road">Play free</a> · <a href="https://x.com/aniketjart/status/2121793239175119279">Original gameplay</a></sub>
 </td>
-<td width="25%"></td>
 <td width="25%"></td>
 <td width="25%"></td>
 </tr>

@@ -1,6 +1,61 @@
 {
-  "count": 13,
+  "count": 14,
   "games": [
+    {
+      "title": "Ultra4 Dune",
+      "summary": "Race rivals across massive dunes in a multiplayer off-road desert racer.",
+      "description": "Race across an endless desert, launch off massive dunes and carve tracks as you compete with rivals in off-road crawlers, monster trucks and more.",
+      "genres": [
+        "racing",
+        "driving"
+      ],
+      "tags": [
+        "multiplayer",
+        "dune-racing",
+        "off-road",
+        "off-road-crawlers",
+        "monster-trucks",
+        "desert-racing",
+        "massive-dunes"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [],
+      "modes": [
+        "online-multiplayer"
+      ],
+      "creators": [
+        "aniketjart"
+      ],
+      "made_with": [
+        "gpt-6-3-astra",
+        "threejs",
+        "crayon"
+      ],
+      "links": [
+        {
+          "type": "play",
+          "url": "https://app.usecrayon.ai/play/ultra4-dune"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/aniketjart/status/2134113816221000165",
+          "label": "Watch gameplay"
+        }
+      ],
+      "added": "2026-12-19",
+      "slug": "ultra4-dune",
+      "type": "game",
+      "url": "https://app.usecrayon.ai/play/ultra4-dune",
+      "play_url": "https://app.usecrayon.ai/play/ultra4-dune",
+      "page": "browse/games/u/ultra4-dune.md",
+      "thumb": "media/thumbs/ultra4-dune.webp",
+      "cover": "media/thumbs/ultra4-dune.webp",
+      "featured": false
+    },
     {
       "title": "Nightwire",
       "summary": "Lead a team of superheroes through a citywide crisis in this episodic story game.",
