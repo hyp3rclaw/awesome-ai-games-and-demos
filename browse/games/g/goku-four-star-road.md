@@ -69,7 +69,7 @@ This update credits [Gemini Neon](../../made-with/gemini-neon.md) · [Fable 5.2]
 | **Made with** | [🖍️ Crayon](../../made-with/crayon.md) · [Fable 5.2](../../made-with/fable-5-2.md) · [Meshy](../../made-with/meshy.md) · [Tripo](../../made-with/tripo.md) · [ElevenLabs](../../made-with/elevenlabs.md) · [Opus 5.5](../../made-with/opus-5-5.md) · [GPT Images](../../made-with/gpt-images.md) · [Gemini Neon](../../made-with/gemini-neon.md) · [GPT 6.3 Astra](../../made-with/gpt-6-3-astra.md) · [Three.js](../../made-with/threejs.md) |
 | **Runs on** | [🌐 Web browser](../../platforms/web.md) |
 | **Input** | keyboard |
-| **Modes** | single-player |
+| **Modes** | [Single Player](../../modes/single-player.md) |
 | **Price** | free |
 | **Tags** | [#fan-game](../../tags/fan-game.md) [#anime](../../tags/anime.md) [#dragon-ball](../../tags/dragon-ball.md) [#red-ribbon-army](../../tags/red-ribbon-army.md) [#android-8](../../tags/android-8.md) [#maze](../../tags/maze.md) [#ninja-murasaki](../../tags/ninja-murasaki.md) [#buyon](../../tags/buyon.md) [#general-white](../../tags/general-white.md) [#muscle-tower](../../tags/muscle-tower.md) |
 | **Note** | Fan-made, non-commercial |

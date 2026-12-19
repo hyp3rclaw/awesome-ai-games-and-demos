@@ -43,11 +43,11 @@ Collecting and showcasing AI gems ~ browser games, 3D demos, interactive project
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="browse/games/u/ultra4-dune.md"><img src="media/thumbs/ultra4-dune.webp" alt="Ultra4 Dune: Race rivals across massive dunes in a multiplayer off-road desert racer." width="100%"></a><br>
+<a href="browse/games/u/ultra4-dune.md"><img src="media/thumbs/ultra4-dune.webp" alt="Ultra4 Dune: Race Baja trucks, bikes and buggies online in a multiplayer off-road desert racer." width="100%"></a><br>
 <b><a href="browse/games/u/ultra4-dune.md">Ultra4 Dune</a></b><br>
-Race rivals across massive dunes in a multiplayer off-road desert racer.<br>
+Race Baja trucks, bikes and buggies online in a multiplayer off-road desert racer.<br>
 <sub>Game · Web browser · by <a href="browse/creators/aniketjart.md">Aniket</a></sub><br>
-<sub><a href="https://app.usecrayon.ai/play/ultra4-dune?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=ultra4-dune">Play</a> · <a href="https://x.com/aniketjart/status/2134113816221000165">Watch gameplay</a></sub>
+<sub><a href="https://app.usecrayon.ai/play/ultra4-dune?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=ultra4-dune">Play</a> · <a href="https://x.com/aniketjart/status/2134113816221000165">Original gameplay</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="browse/games/n/nightwire.md"><img src="media/thumbs/nightwire.webp" alt="Nightwire: Lead a team of superheroes through a citywide crisis in this episodic story game." width="100%"></a><br>
@@ -129,6 +129,8 @@ A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.<b
 <summary>Browse by genre, controls, and more</summary>
 
 **Controls** · [keyboard](browse/inputs/keyboard.md) <sub>2</sub>
+
+**Play modes** · [Online Multiplayer](browse/modes/online-multiplayer.md) <sub>1</sub> · [Single Player](browse/modes/single-player.md) <sub>1</sub>
 
 **Genres** · [⚔️ Action](browse/genres/action.md) <sub>8</sub> · [🗺️ Adventure](browse/genres/adventure.md) <sub>5</sub> · [🚗 Driving](browse/genres/driving.md) <sub>3</sub> · [🪽 Flying](browse/genres/flying.md) <sub>3</sub> · [🏎️ Racing](browse/genres/racing.md) <sub>3</sub> · [📖 Story & Narrative](browse/genres/story.md) <sub>3</sub> · [🕹️ Arcade](browse/genres/arcade.md) <sub>2</sub> · [🧗 Platformer](browse/genres/platformer.md) <sub>2</sub> · [🎲 Roguelike](browse/genres/roguelike.md) <sub>2</sub> · [🏗️ Simulation](browse/genres/simulation.md) <sub>2</sub> · [👊 Beat 'em up](browse/genres/beat-em-up.md) <sub>1</sub> · [🥊 Fighting](browse/genres/fighting.md) <sub>1</sub> · [🎯 Shooter](browse/genres/shooter.md) <sub>1</sub> · [♟️ Strategy](browse/genres/strategy.md) <sub>1</sub> · [🔥 Survival](browse/genres/survival.md) <sub>1</sub>
 

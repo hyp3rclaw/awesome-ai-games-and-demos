@@ -3,20 +3,25 @@
   "games": [
     {
       "title": "Ultra4 Dune",
-      "summary": "Race rivals across massive dunes in a multiplayer off-road desert racer.",
-      "description": "Race across an endless desert, launch off massive dunes and carve tracks as you compete with rivals in off-road crawlers, monster trucks and more.",
+      "summary": "Race Baja trucks, bikes and buggies online in a multiplayer off-road desert racer.",
+      "description": "Race across an endless desert, launch off massive dunes and carve tracks in an online off-road racer. The latest update adds the Baja #47 and lets bikes and revamped buggies race together.",
       "genres": [
         "racing",
         "driving"
       ],
       "tags": [
         "multiplayer",
+        "online-racing",
         "dune-racing",
         "off-road",
         "off-road-crawlers",
         "monster-trucks",
         "desert-racing",
-        "massive-dunes"
+        "massive-dunes",
+        "baja-truck",
+        "dirt-bikes",
+        "revamped-buggies",
+        "mixed-vehicle-racing"
       ],
       "platforms": [
         "web"
@@ -29,9 +34,10 @@
         "aniketjart"
       ],
       "made_with": [
+        "crayon",
         "gpt-6-3-astra",
-        "threejs",
-        "crayon"
+        "neon",
+        "threejs"
       ],
       "links": [
         {
@@ -43,9 +49,22 @@
         {
           "type": "x",
           "url": "https://x.com/aniketjart/status/2134113816221000165",
-          "label": "Watch gameplay"
+          "label": "Original gameplay"
         }
       ],
+      "latest_update": {
+        "date": "2026-12-19",
+        "title": "Baja",
+        "summary": "Race the new Baja #47 and race bikes alongside revamped buggies online. The post credits Crayon Pro, GPT Astra 6.3, Neon and Three.js.",
+        "play_url": "https://app.usecrayon.ai/play/ultra4-dune",
+        "video_url": "https://x.com/usecrayon/status/2134365267123949861",
+        "made_with": [
+          "crayon",
+          "gpt-6-3-astra",
+          "neon",
+          "threejs"
+        ]
+      },
       "added": "2026-12-19",
       "slug": "ultra4-dune",
       "type": "game",
