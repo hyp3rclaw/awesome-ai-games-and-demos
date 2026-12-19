@@ -2,7 +2,7 @@
 
 Collecting and showcasing AI gems ~ browser games, 3D demos, interactive projects, web platforms, and asset packs.
 
-[**Browse all**](browse/all.md) · [Games](browse/types/game.md) · [Asset packs](browse/types/asset-pack.md) · [Demos](browse/types/demo.md) · [Catalog JSON](catalog.json)
+[**Browse all**](browse/all.md) · [Games](browse/types/game.md) · [Asset packs](browse/types/asset-pack.md) · [Demos](browse/types/demo.md) · [Projects](browse/types/project.md) · [Catalog JSON](catalog.json)
 
 <table>
 <tr>
@@ -75,12 +75,21 @@ Master five fighters and chain combos in a 3D arcade fighter with story quests.<
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="browse/showcase/h/humanoit.md"><img src="media/thumbs/humanoit.webp" alt="Humanoit: Open-source browser-based 3D character editor for sculpting, hair, clothing and animation." width="100%"></a><br>
+<b><a href="browse/showcase/h/humanoit.md">Humanoit</a></b><br>
+Open-source browser-based 3D character editor for sculpting, hair, clothing and animation.<br>
+<sub>Project · Web browser · mouse · keyboard · GLB · OBJ · by <a href="browse/creators/azakhary.md">Avetis Zakharyan</a></sub><br>
+<sub><a href="https://humanoit.dev/">Explore project</a> · <a href="https://x.com/azakhary/status/2133222828396724334">Open-source announcement</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="browse/showcase/g/gpt-6-3-astra-demo.md"><img src="media/thumbs/gpt-6-3-astra-demo.webp" alt="GPT 6.3 Astra Demo: A first-person dual-pistol animation in a neon-lit sci-fi corridor." width="100%"></a><br>
 <b><a href="browse/showcase/g/gpt-6-3-astra-demo.md">GPT 6.3 Astra Demo</a></b><br>
 A first-person dual-pistol animation in a neon-lit sci-fi corridor.<br>
 <sub>Demo</sub><br>
 <sub><a href="https://x.com/TusharXo/status/2132275874032676962">Try demo</a> · <a href="https://x.com/TusharXo/status/2132275874032676962">Watch the demo</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="browse/games/s/swarm-control.md"><img src="media/thumbs/swarm-control.webp" alt="Swarm Control: Play as xQc in a 3D roguelite shooter against endless AI agent swarms." width="100%"></a><br>
 <b><a href="browse/games/s/swarm-control.md">Swarm Control</a></b><br>
@@ -88,8 +97,6 @@ Play as xQc in a 3D roguelite shooter against endless AI agent swarms.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/swarm-control?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=swarm-control">Play</a> · <a href="https://x.com/usecrayon/status/2132569805928718552">Watch announcement</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="browse/games/a/asgard-sunwing.md"><img src="media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard on golden wings or use a hammer to pull through the sky." width="100%"></a><br>
 <b><a href="browse/games/a/asgard-sunwing.md">Asgard — Sunwing</a></b><br>
@@ -97,6 +104,8 @@ Fly across Asgard on golden wings or use a hammer to pull through the sky.<br>
 <sub>Game · Web browser · by <a href="browse/creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Watch gameplay</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="browse/showcase/a/astra-6-3-car-demo.md"><img src="media/thumbs/astra-6-3-car-demo.webp" alt="Astra 6.3 Car Demo: A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra." width="100%"></a><br>
 <b><a href="browse/showcase/a/astra-6-3-car-demo.md">Astra 6.3 Car Demo</a></b><br>
@@ -104,21 +113,12 @@ A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra.<br
 <sub>Demo</sub><br>
 <sub><a href="https://x.com/TusharXo/status/2132188830199619678">Try demo</a> · <a href="https://x.com/TusharXo/status/2132188830199619678">Watch the Astra car demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="browse/games/t/the-return-line.md"><img src="media/thumbs/the-return-line.webp" alt="The Return Line: Run and jump across 13 floating worlds in an endless anime parkour game." width="100%"></a><br>
 <b><a href="browse/games/t/the-return-line.md">The Return Line</a></b><br>
 Run and jump across 13 floating worlds in an endless anime parkour game.<br>
 <sub>Game · Web browser</sub><br>
 <sub><a href="https://app.usecrayon.ai/play/the-return-line?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=the-return-line">Play</a> · <a href="https://x.com/usecrayon/status/2132180626346541085">Game announcement</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="browse/games/s/sol.md"><img src="media/thumbs/sol.webp" alt="SOL: A cozy sci-fi flying adventure delivering mail from tropical islands to orbit." width="100%"></a><br>
-<b><a href="browse/games/s/sol.md">SOL</a></b><br>
-A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.<br>
-<sub>Game · Web browser</sub><br>
-<sub><a href="https://app.usecrayon.ai/play/sol?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=sol">Play</a> · <a href="https://x.com/usecrayon/status/2131821598143566268">Watch announcement</a></sub>
 </td>
 </tr>
 </table>
@@ -128,13 +128,13 @@ A cozy sci-fi flying adventure delivering mail from tropical islands to orbit.<b
 <details>
 <summary>Browse by genre, controls, and more</summary>
 
-**Controls** · [keyboard](browse/inputs/keyboard.md) <sub>2</sub>
+**Controls** · [keyboard](browse/inputs/keyboard.md) <sub>3</sub> · [mouse](browse/inputs/mouse.md) <sub>1</sub>
 
 **Play modes** · [Online Multiplayer](browse/modes/online-multiplayer.md) <sub>1</sub> · [Single Player](browse/modes/single-player.md) <sub>1</sub>
 
 **Genres** · [⚔️ Action](browse/genres/action.md) <sub>8</sub> · [🗺️ Adventure](browse/genres/adventure.md) <sub>5</sub> · [🚗 Driving](browse/genres/driving.md) <sub>3</sub> · [🪽 Flying](browse/genres/flying.md) <sub>3</sub> · [🏎️ Racing](browse/genres/racing.md) <sub>3</sub> · [📖 Story & Narrative](browse/genres/story.md) <sub>3</sub> · [🕹️ Arcade](browse/genres/arcade.md) <sub>2</sub> · [🧗 Platformer](browse/genres/platformer.md) <sub>2</sub> · [🎲 Roguelike](browse/genres/roguelike.md) <sub>2</sub> · [🏗️ Simulation](browse/genres/simulation.md) <sub>2</sub> · [👊 Beat 'em up](browse/genres/beat-em-up.md) <sub>1</sub> · [🥊 Fighting](browse/genres/fighting.md) <sub>1</sub> · [🎯 Shooter](browse/genres/shooter.md) <sub>1</sub> · [♟️ Strategy](browse/genres/strategy.md) <sub>1</sub> · [🔥 Survival](browse/genres/survival.md) <sub>1</sub>
 
-**Platforms** · [🌐 Web browser](browse/platforms/web.md) <sub>14</sub>
+**Platforms** · [🌐 Web browser](browse/platforms/web.md) <sub>15</sub>
 
 [Creators](browse/creators.md) · [All tags](browse/tags.md) · [Made with Crayon](browse/made-with/crayon.md)
 

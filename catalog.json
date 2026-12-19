@@ -889,8 +889,73 @@
       "featured": true
     }
   ],
-  "showcase_count": 4,
+  "showcase_count": 5,
   "showcase": [
+    {
+      "title": "Humanoit",
+      "type": "project",
+      "summary": "Open-source browser-based 3D character editor for sculpting, hair, clothing and animation.",
+      "description": "Shape, dress and animate 3D characters in a browser-based editor. Humanoit combines body and face sculpting, strand-based hair grooming, garment design, cloth simulation and animation, with GLB and OBJ export and MCP support.",
+      "formats": [
+        "GLB",
+        "OBJ"
+      ],
+      "tags": [
+        "3d",
+        "character-editor",
+        "character-creation",
+        "anatomy-editor",
+        "hair-grooming",
+        "garment-design",
+        "cloth-simulation",
+        "animation",
+        "mcp",
+        "open-source",
+        "mit"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "inputs": [
+        "mouse",
+        "keyboard"
+      ],
+      "modes": [],
+      "creators": [
+        "azakhary"
+      ],
+      "made_with": [
+        "gpt-6-3-astra",
+        "threejs"
+      ],
+      "links": [
+        {
+          "type": "website",
+          "url": "https://humanoit.dev/"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/azakhary/humanoit"
+        }
+      ],
+      "videos": [
+        {
+          "type": "x",
+          "url": "https://x.com/azakhary/status/2133222828396724334",
+          "label": "Open-source announcement"
+        }
+      ],
+      "note": "Requires Humanoit Companion even when using the browser editor. Core code is MIT-licensed. Optional third-party packages and assets may have separate terms.",
+      "added": "2026-12-16",
+      "slug": "humanoit",
+      "url": "https://humanoit.dev/",
+      "play_url": null,
+      "genres": [],
+      "page": "browse/showcase/h/humanoit.md",
+      "thumb": "media/thumbs/humanoit.webp",
+      "cover": "media/thumbs/humanoit.webp",
+      "featured": false
+    },
     {
       "title": "GPT 6.3 Astra Demo",
       "type": "demo",

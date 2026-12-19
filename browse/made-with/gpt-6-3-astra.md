@@ -2,7 +2,7 @@
 
 # Made with GPT 6.3 Astra
 
-11 listings.
+12 listings.
 
 <table>
 <tr>
@@ -37,6 +37,13 @@ Master five fighters and chain combos in a 3D arcade fighter with story quests.<
 </tr>
 <tr>
 <td width="25%" valign="top">
+<a href="../showcase/h/humanoit.md"><img src="../../media/thumbs/humanoit.webp" alt="Humanoit: Open-source browser-based 3D character editor for sculpting, hair, clothing and animation." width="100%"></a><br>
+<b><a href="../showcase/h/humanoit.md">Humanoit</a></b><br>
+Open-source browser-based 3D character editor for sculpting, hair, clothing and animation.<br>
+<sub>Project · Web browser · mouse · keyboard · GLB · OBJ · by <a href="../creators/azakhary.md">Avetis Zakharyan</a></sub><br>
+<sub><a href="https://humanoit.dev/">Explore project</a> · <a href="https://x.com/azakhary/status/2133222828396724334">Open-source announcement</a></sub>
+</td>
+<td width="25%" valign="top">
 <a href="../showcase/g/gpt-6-3-astra-demo.md"><img src="../../media/thumbs/gpt-6-3-astra-demo.webp" alt="GPT 6.3 Astra Demo: A first-person dual-pistol animation in a neon-lit sci-fi corridor." width="100%"></a><br>
 <b><a href="../showcase/g/gpt-6-3-astra-demo.md">GPT 6.3 Astra Demo</a></b><br>
 A first-person dual-pistol animation in a neon-lit sci-fi corridor.<br>
@@ -57,6 +64,8 @@ Fly across Asgard on golden wings or use a hammer to pull through the sky.<br>
 <sub>Game · Web browser · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Watch gameplay</a></sub>
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="../showcase/a/astra-6-3-car-demo.md"><img src="../../media/thumbs/astra-6-3-car-demo.webp" alt="Astra 6.3 Car Demo: A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra." width="100%"></a><br>
 <b><a href="../showcase/a/astra-6-3-car-demo.md">Astra 6.3 Car Demo</a></b><br>
@@ -64,8 +73,6 @@ A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra.<br
 <sub>Demo</sub><br>
 <sub><a href="https://x.com/TusharXo/status/2132188830199619678">Try demo</a> · <a href="https://x.com/TusharXo/status/2132188830199619678">Watch the Astra car demo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="../games/t/the-return-line.md"><img src="../../media/thumbs/the-return-line.webp" alt="The Return Line: Run and jump across 13 floating worlds in an endless anime parkour game." width="100%"></a><br>
 <b><a href="../games/t/the-return-line.md">The Return Line</a></b><br>
@@ -87,6 +94,5 @@ Fan-made Dragon Ball beat 'em up through the Red Ribbon camp to Muscle Tower<br>
 <sub>Game · Web browser · keyboard · free · by <a href="../creators/aniketjart.md">Aniket</a></sub><br>
 <sub><a href="https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=goku-four-star-road">Play free</a> · <a href="https://x.com/aniketjart/status/2121793239175119279">Original gameplay</a></sub>
 </td>
-<td width="25%"></td>
 </tr>
 </table>

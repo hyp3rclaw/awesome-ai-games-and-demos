@@ -2,11 +2,11 @@
 
 # All creators
 
-3 creators, A to Z.
+4 creators, A to Z.
 
 ### A
 
-[Aniket](creators/aniketjart.md) <sub>3</sub>
+[Aniket](creators/aniketjart.md) <sub>3</sub> · [Avetis Zakharyan](creators/azakhary.md) <sub>1</sub>
 
 ### C
 
