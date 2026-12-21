@@ -4,7 +4,7 @@
 
 | Listing | Type and genres | What it is | Open |
 |---|---|---|---|
-| [**Asgard — Sunwing**](games/a/asgard-sunwing.md) | Game · Flying · Adventure · Simulation | Fly across Asgard on golden wings or use a hammer to pull through the sky. | [Play](https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=asgard-sunwing) |
+| [**Asgard — Sunwing**](games/a/asgard-sunwing.md) | Game · Action · Flying · Adventure · Simulation | Fly across Asgard or fight as Thor in a Ragnarok mode to defend the realm. | [Play](https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=asgard-sunwing) |
 | [**Astra 6.3 Car Demo**](showcase/a/astra-6-3-car-demo.md) | Demo | A pink tuner car showcased in a cherry blossom city, made with GPT 6.3 Astra. | [Try demo](https://x.com/TusharXo/status/2132188830199619678) |
 | [**Crayon Heat**](games/c/crayon-heat.md) | Game · Racing · Driving | Tune your car in the garage and drift past rivals on city streets at night. | [Play free](https://app.usecrayon.ai/play/0ad7fcc3-13e3-4d31-8a91-024f445ca94c?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=crayon-heat) |
 | [**Fist Circuit**](games/f/fist-circuit.md) | Game · Fighting · Arcade · Action · Story & Narrative | Master five fighters and chain combos in a 3D arcade fighter with story quests. | [Play](https://app.usecrayon.ai/play/fist-circuit?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-ai-games-and-demos&utm_content=fist-circuit) |

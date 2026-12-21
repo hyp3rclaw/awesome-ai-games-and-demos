@@ -317,9 +317,10 @@
     },
     {
       "title": "Asgard — Sunwing",
-      "summary": "Fly across Asgard on golden wings or use a hammer to pull through the sky.",
-      "description": "Fly over the Bifröst on Eira’s golden wings or let Rúnar’s hammer pull you through the sky. Dive through waterfalls, land on rooftops and explore Asgard under the northern lights.",
+      "summary": "Fly across Asgard or fight as Thor in a Ragnarok mode to defend the realm.",
+      "description": "Fly over the Bifröst on Eira’s golden wings or let Rúnar’s hammer pull you through the sky. Dive through waterfalls, land on rooftops and explore Asgard under the northern lights. A new Ragnarok fight mode is in development, where Thor defends Asgard.",
       "genres": [
+        "action",
         "flying",
         "adventure",
         "simulation"
@@ -330,7 +331,11 @@
         "bifrost",
         "flight",
         "exploration",
-        "waterfalls"
+        "waterfalls",
+        "ragnarok",
+        "thor",
+        "asgard-defense",
+        "combat"
       ],
       "platforms": [
         "web"
@@ -343,7 +348,8 @@
       "made_with": [
         "gpt-6-3-astra",
         "threejs",
-        "crayon"
+        "crayon",
+        "tripo"
       ],
       "links": [
         {
@@ -355,9 +361,22 @@
         {
           "type": "x",
           "url": "https://x.com/aniketjart/status/2132272999688737101",
-          "label": "Watch gameplay"
+          "label": "Original gameplay"
         }
       ],
+      "latest_update": {
+        "date": "2026-12-21",
+        "title": "Ragnarok fight mode in development",
+        "summary": "Aniket is working on a Ragnarok fight mode where players fight as Thor to defend Asgard, turning the game toward action-adventure. The post credits GPT 6.3 Astra, Crayon, Tripo and Three.js.",
+        "play_url": "https://app.usecrayon.ai/play/asgard-sunwing",
+        "video_url": "https://x.com/aniketjart/status/2134827911534514220",
+        "made_with": [
+          "gpt-6-3-astra",
+          "crayon",
+          "tripo",
+          "threejs"
+        ]
+      },
       "added": "2026-12-14",
       "slug": "asgard-sunwing",
       "type": "game",

@@ -98,11 +98,11 @@ Play as xQc in a 3D roguelite shooter against endless AI agent swarms.<br>
 <sub><a href="https://app.usecrayon.ai/play/swarm-control?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=swarm-control">Play</a> · <a href="https://x.com/usecrayon/status/2132569805928718552">Watch announcement</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="browse/games/a/asgard-sunwing.md"><img src="media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard on golden wings or use a hammer to pull through the sky." width="100%"></a><br>
+<a href="browse/games/a/asgard-sunwing.md"><img src="media/thumbs/asgard-sunwing.webp" alt="Asgard — Sunwing: Fly across Asgard or fight as Thor in a Ragnarok mode to defend the realm." width="100%"></a><br>
 <b><a href="browse/games/a/asgard-sunwing.md">Asgard — Sunwing</a></b><br>
-Fly across Asgard on golden wings or use a hammer to pull through the sky.<br>
+Fly across Asgard or fight as Thor in a Ragnarok mode to defend the realm.<br>
 <sub>Game · Web browser · by <a href="browse/creators/aniketjart.md">Aniket</a></sub><br>
-<sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Watch gameplay</a></sub>
+<sub><a href="https://app.usecrayon.ai/play/asgard-sunwing?utm_source=github&amp;utm_medium=awesome-list&amp;utm_campaign=awesome-ai-games-and-demos&amp;utm_content=asgard-sunwing">Play</a> · <a href="https://x.com/aniketjart/status/2132272999688737101">Original gameplay</a></sub>
 </td>
 </tr>
 <tr>
@@ -132,7 +132,7 @@ Run and jump across 13 floating worlds in an endless anime parkour game.<br>
 
 **Play modes** · [Online Multiplayer](browse/modes/online-multiplayer.md) <sub>1</sub> · [Single Player](browse/modes/single-player.md) <sub>1</sub>
 
-**Genres** · [⚔️ Action](browse/genres/action.md) <sub>8</sub> · [🗺️ Adventure](browse/genres/adventure.md) <sub>5</sub> · [🚗 Driving](browse/genres/driving.md) <sub>3</sub> · [🪽 Flying](browse/genres/flying.md) <sub>3</sub> · [🏎️ Racing](browse/genres/racing.md) <sub>3</sub> · [📖 Story & Narrative](browse/genres/story.md) <sub>3</sub> · [🕹️ Arcade](browse/genres/arcade.md) <sub>2</sub> · [🧗 Platformer](browse/genres/platformer.md) <sub>2</sub> · [🎲 Roguelike](browse/genres/roguelike.md) <sub>2</sub> · [🏗️ Simulation](browse/genres/simulation.md) <sub>2</sub> · [👊 Beat 'em up](browse/genres/beat-em-up.md) <sub>1</sub> · [🥊 Fighting](browse/genres/fighting.md) <sub>1</sub> · [🎯 Shooter](browse/genres/shooter.md) <sub>1</sub> · [♟️ Strategy](browse/genres/strategy.md) <sub>1</sub> · [🔥 Survival](browse/genres/survival.md) <sub>1</sub>
+**Genres** · [⚔️ Action](browse/genres/action.md) <sub>9</sub> · [🗺️ Adventure](browse/genres/adventure.md) <sub>5</sub> · [🚗 Driving](browse/genres/driving.md) <sub>3</sub> · [🪽 Flying](browse/genres/flying.md) <sub>3</sub> · [🏎️ Racing](browse/genres/racing.md) <sub>3</sub> · [📖 Story & Narrative](browse/genres/story.md) <sub>3</sub> · [🕹️ Arcade](browse/genres/arcade.md) <sub>2</sub> · [🧗 Platformer](browse/genres/platformer.md) <sub>2</sub> · [🎲 Roguelike](browse/genres/roguelike.md) <sub>2</sub> · [🏗️ Simulation](browse/genres/simulation.md) <sub>2</sub> · [👊 Beat 'em up](browse/genres/beat-em-up.md) <sub>1</sub> · [🥊 Fighting](browse/genres/fighting.md) <sub>1</sub> · [🎯 Shooter](browse/genres/shooter.md) <sub>1</sub> · [♟️ Strategy](browse/genres/strategy.md) <sub>1</sub> · [🔥 Survival](browse/genres/survival.md) <sub>1</sub>
 
 **Platforms** · [🌐 Web browser](browse/platforms/web.md) <sub>15</sub>
 
